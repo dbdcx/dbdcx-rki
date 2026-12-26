@@ -1,0 +1,3 @@
+standort	bundesland	datum	viruslast	viruslast_normalisiert	vorhersage	obere_schranke	untere_schranke	einwohner	laborwechsel	typ	unter_bg
+Aachen	NW	2024-08-07	250	204.6269004855912	249.9999999999997	328.69580491295903	190.145414288297	206424	nein	Influenza A	ja
+Aachen	NW	2024-08-08	NA	NA	250.14158126652686	314.4764568154539	198.96818767338524	206424	nein	Influenza A	NA

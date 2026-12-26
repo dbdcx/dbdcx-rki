@@ -1,0 +1,146 @@
+name: rki
+title: "RKI: Health Surveillance in Germany"
+description: >
+  The data that the Robert Koch Institute publishes about infections in Germany: viruses in wastewater, reported
+  cases, consultations, emergency departments and intensive care.
+version: 0.0.1
+logo:
+  light_theme: logo/light.svg
+  dark_theme: logo/dark.svg
+  monochrome: logo/monochrome.svg
+
+functions:
+  - name: rki_wastewater
+    kind: table
+    description: "Viral load in the wastewater of treatment plants."
+    parameters: []
+
+  - name: rki_wastewater_germany
+    kind: table
+    description: "Viral load in wastewater, weekly for all of Germany."
+    parameters: []
+
+  - name: rki_influenza
+    kind: table
+    description: "Laboratory-confirmed influenza cases by week, state and age."
+    parameters: []
+
+  - name: rki_covid19
+    kind: table
+    description: "COVID-19 cases by week, state and age."
+    parameters: []
+
+  - name: rki_rsv
+    kind: table
+    description: "RSV cases by week, state and age."
+    parameters: []
+
+  - name: rki_respiratory_consultations
+    kind: table
+    description: "Doctor visits for acute respiratory illness by week, state and age."
+    parameters: []
+
+  - name: rki_severe_respiratory_admissions
+    kind: table
+    description: "Hospital admissions for severe acute respiratory illness by week and age."
+    parameters: []
+
+  - name: rki_grippeweb
+    kind: table
+    description: "Respiratory illness that people report themselves in GrippeWeb."
+    parameters: []
+
+  - name: rki_emergency_departments
+    kind: table
+    description: "Share of syndromes among the patients of emergency departments by day."
+    parameters: []
+
+  - name: rki_intensive_care
+    kind: table
+    description: "Intensive care beds by day."
+    parameters:
+      - name: level
+        type: varchar
+        optional: true
+
+examples:
+  - title: "Viral load in the wastewater of treatment plants"
+    description: The first 10 rows.
+    function: rki_wastewater
+    statements:
+      - |
+        SELECT *
+        FROM rki_wastewater()
+        LIMIT 10
+  - title: "Viral load in wastewater, weekly for all of Germany"
+    description: The first 10 rows.
+    function: rki_wastewater_germany
+    statements:
+      - |
+        SELECT *
+        FROM rki_wastewater_germany()
+        LIMIT 10
+  - title: "Laboratory-confirmed influenza cases by week, state and age"
+    description: The first 10 rows.
+    function: rki_influenza
+    statements:
+      - |
+        SELECT *
+        FROM rki_influenza()
+        LIMIT 10
+  - title: "COVID-19 cases by week, state and age"
+    description: The first 10 rows.
+    function: rki_covid19
+    statements:
+      - |
+        SELECT *
+        FROM rki_covid19()
+        LIMIT 10
+  - title: "RSV cases by week, state and age"
+    description: The first 10 rows.
+    function: rki_rsv
+    statements:
+      - |
+        SELECT *
+        FROM rki_rsv()
+        LIMIT 10
+  - title: "Doctor visits for acute respiratory illness by week, state and age"
+    description: The first 10 rows.
+    function: rki_respiratory_consultations
+    statements:
+      - |
+        SELECT *
+        FROM rki_respiratory_consultations()
+        LIMIT 10
+  - title: "Hospital admissions for severe acute respiratory illness by week and age"
+    description: The first 10 rows.
+    function: rki_severe_respiratory_admissions
+    statements:
+      - |
+        SELECT *
+        FROM rki_severe_respiratory_admissions()
+        LIMIT 10
+  - title: "Respiratory illness that people report themselves in GrippeWeb"
+    description: The first 10 rows.
+    function: rki_grippeweb
+    statements:
+      - |
+        SELECT *
+        FROM rki_grippeweb()
+        LIMIT 10
+  - title: "Share of syndromes among the patients of emergency departments by day"
+    description: The first 10 rows.
+    function: rki_emergency_departments
+    statements:
+      - |
+        SELECT *
+        FROM rki_emergency_departments()
+        LIMIT 10
+  - title: "Intensive care beds by day"
+    description: The first 10 rows.
+    function: rki_intensive_care
+    statements:
+      - |
+        SELECT *
+        FROM rki_intensive_care('germany')
+        LIMIT 10

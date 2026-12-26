@@ -1,0 +1,3 @@
+date	ed_type	age_group	syndrome	relative_cases	relative_cases_7day_ma	expected_value	expected_lowerbound	expected_upperbound	ed_count
+2019-01-01	all	0-4	ARI	28.814	NA	26.3545168275563	22.1466172128425	30.7995839815793	8
+2019-01-02	all	0-4	ARI	27.273	NA	26.4266975044501	22.2128557677076	30.8777080587767	10

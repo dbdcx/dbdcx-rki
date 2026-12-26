@@ -1,0 +1,50 @@
+# Hyper knows the columns of every function. No row is asked for, so no request is sent
+query N
+SELECT count(*) FROM (SELECT * FROM rki_wastewater() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM rki_wastewater_germany() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM rki_influenza() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM rki_covid19() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM rki_rsv() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM rki_respiratory_consultations() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM rki_severe_respiratory_admissions() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM rki_grippeweb() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM rki_emergency_departments() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM rki_intensive_care('germany') LIMIT 0)
+----
+0

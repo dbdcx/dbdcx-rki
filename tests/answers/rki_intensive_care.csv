@@ -1,0 +1,3 @@
+datum,bundesland_id,bundesland_name,behandlungsgruppe,behandlungsgruppe_level_2,anzahl_meldebereiche,intensivbetten_belegt,intensivbetten_frei,intensivbetten_7_tage_notfallreserve,kapazitaeten_frei_invasive_beatmung_gesamt,betriebssituation_regulaerer_betrieb,betriebssituation_teilweise_eingeschraenkt,betriebssituation_eingeschraenkt,betriebssituation_keine_angabe,einschraenkung_beatmungsgeraet,einschraenkung_material,einschraenkung_personal,einschraenkung_raum
+2020-03-20,01,Schleswig-Holstein,Erwachsene,ERWACHSENE,13,16,99,NA,68,11,2,0,0,NA,NA,NA,NA
+2020-03-20,02,Hamburg,Erwachsene,ERWACHSENE,11,24,115,NA,70,9,0,2,0,NA,NA,NA,NA
