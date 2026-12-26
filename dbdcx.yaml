@@ -3,7 +3,7 @@ title: "RKI: Health Surveillance in Germany"
 description: >
   The data that the Robert Koch Institute publishes about infections in Germany: viruses in wastewater, reported
   cases, consultations, emergency departments and intensive care.
-version: 0.0.1
+version: 0.0.2
 logo:
   light_theme: logo/light.svg
   dark_theme: logo/dark.svg
