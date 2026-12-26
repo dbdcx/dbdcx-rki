@@ -62,6 +62,8 @@ functions:
       - name: level
         type: varchar
         optional: true
+        description: >
+          state for a row of each state, of adults only, or germany, which also has children. Without it, state.
 
 examples:
   - title: "Viral load in the wastewater of treatment plants"
